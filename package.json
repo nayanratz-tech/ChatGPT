@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "node scripts/validate-site.mjs",
+    "dev": "python3 -m http.server 4173"
+  }
+}
